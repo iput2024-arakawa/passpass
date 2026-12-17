@@ -3,3 +3,4 @@ dist/
 .pass-pass/
 *.db
 coverage/
+GEMINI.md
